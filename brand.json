@@ -1,0 +1,146 @@
+{
+  "brand": "Alpha Glass",
+  "code": "AG",
+  "tagline": "Spesialis Kaca Mobil Bekasi · Kaca Terjaga, Hati Lega",
+  "domain": "alphaglass.id",
+  "social": {
+    "instagram": "@alphaglass.id",
+    "tiktok": "@alphaglass.id",
+    "whatsapp": "6281111813188"
+  },
+  "colors": {
+    "primary": [
+      {
+        "token": "Red/100",
+        "hex": "#FEE2E2",
+        "rule": "Tint halus untuk alert atau highlight ringan"
+      },
+      {
+        "token": "Red/200",
+        "hex": "#FCA5A5",
+        "rule": "Aksen teks merah muda di atas permukaan gelap"
+      },
+      {
+        "token": "Red/300",
+        "hex": "#F87171",
+        "rule": "Hover state link dan ikon sekunder"
+      },
+      {
+        "token": "Red/400",
+        "hex": "#FE0101",
+        "rule": "Brand Core: warna logo utama Alpha Glass"
+      },
+      {
+        "token": "Red/500",
+        "hex": "#DC2626",
+        "rule": "UI Primary: tombol CTA utama & badge aktif"
+      },
+      {
+        "token": "Red/700",
+        "hex": "#991B1B",
+        "rule": "Border aktif dan hover tombol gelap"
+      },
+      {
+        "token": "Red/900",
+        "hex": "#450A0A",
+        "rule": "Latar pill & kartu highlight merah gelap"
+      },
+      {
+        "token": "Red/950",
+        "hex": "#1F0606",
+        "rule": "Glow atmosfer halus di atas canvas hitam"
+      }
+    ],
+    "neutral": [
+      {
+        "token": "Base/White",
+        "hex": "#FFFFFF",
+        "rule": "Teks utama di canvas gelap & logo monokrom"
+      },
+      {
+        "token": "Neutral/100",
+        "hex": "#F4F4F5",
+        "rule": "Canvas light mode & teks sekunder terang"
+      },
+      {
+        "token": "Neutral/300",
+        "hex": "#D4D4D8",
+        "rule": "Metallic Silver: aksen 'GLASS' pada logo"
+      },
+      {
+        "token": "Neutral/400",
+        "hex": "#A1A1AA",
+        "rule": "Teks body sekunder & caption"
+      },
+      {
+        "token": "Neutral/600",
+        "hex": "#52525B",
+        "rule": "Teks muted & metadata"
+      },
+      {
+        "token": "Neutral/800",
+        "hex": "#27272A",
+        "rule": "Border garis (line-1) di atas permukaan gelap"
+      },
+      {
+        "token": "Neutral/900",
+        "hex": "#141418",
+        "rule": "Surface-1: latar setiap sheet 16:9"
+      },
+      {
+        "token": "Neutral/950",
+        "hex": "#09090B",
+        "rule": "Canvas utama (dark mode)"
+      },
+      {
+        "token": "Base/Black",
+        "hex": "#000000",
+        "rule": "Latar badge logo resmi Alpha Glass"
+      }
+    ],
+    "semantic": [
+      {
+        "token": "Success/400",
+        "hex": "#22C55E",
+        "rule": "Status selesai 2 jam & garansi aktif 1 tahun"
+      },
+      {
+        "token": "Warning/400",
+        "hex": "#F59E0B",
+        "rule": "Peringatan retak kaca & urgensi darurat"
+      },
+      {
+        "token": "Info/400",
+        "hex": "#38BDF8",
+        "rule": "Spesifikasi kaca OEM/SNI & kejernihan kaca"
+      }
+    ]
+  },
+  "gradients": [
+    {
+      "name": "Cahaya Sudut Merah",
+      "css": "radial-gradient(60% 60% at 88% 12%, rgba(254, 1, 1, 0.24) 0%, rgba(9, 9, 11, 0) 70%)",
+      "use": "Sorot latar hero LP dan cover deck"
+    },
+    {
+      "name": "Crimson Beam",
+      "css": "linear-gradient(135deg, #FE0101 0%, #B91C1C 55%, #450A0A 100%)",
+      "use": "Aksen CTA unggulan, banner promo, dan highlight card"
+    },
+    {
+      "name": "Metallic Silver",
+      "css": "linear-gradient(135deg, #D4D4D8 0%, #FFFFFF 45%, #A1A1AA 100%)",
+      "use": "Kilau huruf GLASS & elemen kaca/logam"
+    },
+    {
+      "name": "Obsidian Glass",
+      "css": "linear-gradient(180deg, #18181D 0%, #09090B 100%)",
+      "use": "Permukaan kartu produk & panel spesifikasi"
+    }
+  ],
+  "fonts": {
+    "display": "Outfit",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  }
+}
