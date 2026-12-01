@@ -158,12 +158,15 @@
     .cover {
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
+      justify-content: center;
       align-items: stretch;
+      gap: 48px;
+      aspect-ratio: auto !important;
+      min-height: 460px;
       position: relative;
       overflow: hidden;
       background:
-        radial-gradient(62% 72% at 88% 8%, rgba(254, 1, 1, 0.42) 0%, rgba(185, 28, 28, 0.18) 38%, rgba(20, 20, 24, 0) 72%),
+        radial-gradient(65% 85% at 88% 12%, rgba(254, 1, 1, 0.45) 0%, rgba(185, 28, 28, 0.18) 40%, rgba(20, 20, 24, 0) 72%),
         var(--surface-1);
     }
     .cover-top {
@@ -174,7 +177,7 @@
     .cover-logo svg { height: 72px; width: auto; display: block; }
     .cover-body {
       max-width: 620px;
-      margin-top: auto;
+      margin-top: 0;
     }
     .eyebrow {
       font-size: 12px;
